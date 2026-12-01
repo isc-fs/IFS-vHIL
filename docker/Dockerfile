@@ -46,7 +46,7 @@ FROM scratch AS renode-package
 COPY --from=renode-build /opt/renode/ /
 
 # --- the vHIL image ----------------------------------------------------------
-FROM python:3.11-bookworm@sha256:84fa927127b46670e768371d1ad1be271d57ba93a6fbb3479045c7c6c452432f
+FROM python:3.11-bookworm@sha256:9884c17ef6d305098e3111a7d285941b247fadbd5e0292563b32f8c04bb8ebe0
 
 ARG TARGETARCH
 ARG ARM_GNU_VERSION=14.2.rel1
