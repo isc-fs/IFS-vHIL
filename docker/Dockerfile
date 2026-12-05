@@ -31,7 +31,7 @@
 # The .NET 8 SDK and a C toolchain (tlib), per Renode's build docs; the
 # package bundles its own .NET runtime. One RUN fetches, checks, patches,
 # builds and deletes the tree, so the layer is the package alone (~180 MB).
-FROM mcr.microsoft.com/dotnet/sdk:8.0-bookworm-slim@sha256:6ba9644da07bb5b560a402acec9ca38711a0762969f1b61da261df5c9f6f85da AS renode-build
+FROM mcr.microsoft.com/dotnet/sdk:8.0-bookworm-slim@sha256:1b955f179b02df4f0eb5fadedaa898cbe44d620a64aab52eec72c8e91d1355b5 AS renode-build
 RUN apt-get update && apt-get install -y --no-install-recommends \
         cmake ninja-build build-essential git python3 automake autoconf libtool \
         pkg-config zip xz-utils file \
